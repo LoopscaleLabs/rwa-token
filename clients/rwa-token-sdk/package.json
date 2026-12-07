@@ -2,7 +2,7 @@
     "name": "@bridgesplit/rwa-token-sdk",
     "version": "0.0.27",
     "description": "RWA Token SDK for the development of permissioned tokens on SVM blockchains.",
-    "homepage": "https://github.com/bridgesplit/rwa-token#readme",
+    "homepage": "https://github.com/orca-so/rwa-token#readme",
     "main": "dist/index",
     "types": "dist/index",
     "publishConfig": {
@@ -18,7 +18,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "https://github.com/bridgesplit/rwa-token"
+        "url": "https://github.com/orca-so/rwa-token"
     },
     "keywords": [
         "solana",

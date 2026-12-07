@@ -11,7 +11,7 @@ export type DataRegistry = {
     "version": "0.0.1",
     "spec": "0.1.0",
     "description": "The Data Registry Program (DRP) enables the ledger of generic asset data.",
-    "repository": "https://github.com/bridgesplit/rwa"
+    "repository": "https://github.com/orca-so/rwa-token"
   },
   "instructions": [
     {

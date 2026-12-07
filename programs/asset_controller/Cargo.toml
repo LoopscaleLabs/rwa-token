@@ -18,8 +18,8 @@ default = []
 idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
 
 [dependencies]
-anchor-lang = { git = "https://github.com/bridgesplit/anchor", features = ["init-if-needed", "event-cpi"] }
-anchor-spl = { git = "https://github.com/bridgesplit/anchor", features = ["token_2022_extensions", "token_2022"] }
+anchor-lang = { git = "https://github.com/LoopscaleLabs/anchor", rev = "b5eb8650733a4e057dbb115192c3f399ce121b4d", features = ["init-if-needed", "event-cpi"] }
+anchor-spl = { git = "https://github.com/LoopscaleLabs/anchor", rev = "b5eb8650733a4e057dbb115192c3f399ce121b4d", features = ["token_2022_extensions", "token_2022"] }
 policy_engine = { path = "../policy_engine", features = ["cpi"] }
 identity_registry = { path = "../identity_registry", features = ["cpi"] }
 data_registry = { path = "../data_registry", features = ["cpi"] }
