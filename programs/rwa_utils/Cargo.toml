@@ -9,5 +9,5 @@ crate-type = ["cdylib", "lib"]
 name = "rwa_utils"
 
 [dependencies]
-anchor-lang = { git = "https://github.com/bridgesplit/anchor" }
-anchor-spl = { git = "https://github.com/bridgesplit/anchor" }
+anchor-lang = { git = "https://github.com/LoopscaleLabs/anchor", rev = "b5eb8650733a4e057dbb115192c3f399ce121b4d" }
+anchor-spl = { git = "https://github.com/LoopscaleLabs/anchor", rev = "b5eb8650733a4e057dbb115192c3f399ce121b4d" }

@@ -11,7 +11,7 @@ export type IdentityRegistry = {
     "version": "0.0.1",
     "spec": "0.1.0",
     "description": "The Identity Registry Program (IRP) manages the configurable issuance and tracking of on-chain identities to enable on-chain transaction permissioning.",
-    "repository": "https://github.com/bridgesplit/rwa"
+    "repository": "https://github.com/orca-so/rwa-token"
   },
   "instructions": [
     {
