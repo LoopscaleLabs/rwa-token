@@ -23,4 +23,4 @@ These programs limit the assumed necessary functionality to the support of permi
 
 ## Getting Started
 
-This program is currently in development and not for active use. If you wish to contribute, please reach out to team [at] bridgesplit [dot] com.
+This program is currently in development and not for active use. If you wish to contribute, please reach out to legal [at] formation [dot] so.
