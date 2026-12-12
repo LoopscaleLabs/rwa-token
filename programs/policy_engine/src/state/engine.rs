@@ -60,7 +60,7 @@ impl PolicyEngineAccount {
     }
 }
 
-/// bec of circular dependancy acp's pubkey is hardcoded
+/// bec of circular dependency acp's pubkey is hardcoded
 pub fn get_asset_controller_account_pda(asset_mint: Pubkey) -> Pubkey {
     Pubkey::find_program_address(
         &[asset_mint.as_ref()],
